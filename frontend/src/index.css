@@ -1,0 +1,50 @@
+@import 'leaflet/dist/leaflet.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased text-[#B0B0B0] bg-[#0A0F0D];
+    font-family: 'Inter', 'Noto Sans Kannada', 'Noto Sans Devanagari', system-ui, sans-serif;
+    color-scheme: dark;
+  }
+
+  /* Custom dark scrollbar with lime accent */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0A0F0D;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(154, 205, 50, 0.3);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #9ACD32;
+  }
+}
+
+.zenze-glass {
+  background: rgba(20, 30, 25, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(154, 205, 50, 0.18);
+}
+
+.zenze-glass-subtle {
+  background: rgba(20, 30, 25, 0.45);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.zenze-lime-glow {
+  box-shadow: 0 0 25px rgba(154, 205, 50, 0.25);
+}
+
+.zenze-lime-glow-sm {
+  box-shadow: 0 0 12px rgba(154, 205, 50, 0.2);
+}
