@@ -1,0 +1,135 @@
+[
+  {
+    "state_name": "Karnataka",
+    "canonical_district_name": "Mandya",
+    "aliases": [
+      "ಮಂಡ್ಯ",
+      "mandya district",
+      "sugar city",
+      "srirangapatna",
+      "maddur",
+      "pandavapura"
+    ],
+    "historical_bifurcations": "Carved out of Mysuru district in 1939.",
+    "agroclimatic_zone": "Southern Dry Zone (Zone 6)"
+  },
+  {
+    "state_name": "Karnataka",
+    "canonical_district_name": "Belagavi",
+    "aliases": [
+      "ಬೆಳಗಾವಿ",
+      "belgaum",
+      "belgaum district",
+      "gokak",
+      "chikkodi",
+      "athani"
+    ],
+    "historical_bifurcations": "Renamed officially from Belgaum to Belagavi in 2014.",
+    "agroclimatic_zone": "Northern Transition Zone (Zone 8) & Northern Dry Zone (Zone 3)"
+  },
+  {
+    "state_name": "Karnataka",
+    "canonical_district_name": "Kalaburagi",
+    "aliases": [
+      "ಕಲಬುರಗಿ",
+      "gulbarga",
+      "gulbarga district",
+      "aland",
+      "sedam",
+      "jewargi"
+    ],
+    "historical_bifurcations": "Yadgir district carved out of Kalaburagi in 2009. Renamed from Gulbarga to Kalaburagi in 2014.",
+    "agroclimatic_zone": "North Eastern Dry Zone (Zone 2)"
+  },
+  {
+    "state_name": "Karnataka",
+    "canonical_district_name": "Bidar",
+    "aliases": [
+      "ಬೀದರ್",
+      "bidar district",
+      "bhalki",
+      "humnabad",
+      "basavakalyan"
+    ],
+    "historical_bifurcations": "Transferred to Mysore State in 1956 from Hyderabad State.",
+    "agroclimatic_zone": "North Eastern Transition Zone (Zone 1)"
+  },
+  {
+    "state_name": "Karnataka",
+    "canonical_district_name": "Udupi",
+    "aliases": [
+      "ಉಡುಪಿ",
+      "udupi district",
+      "kundapura",
+      "karkala",
+      "byndoor"
+    ],
+    "historical_bifurcations": "Carved out of Dakshina Kannada (South Canara) in August 1997.",
+    "agroclimatic_zone": "Coastal Zone (Zone 10)"
+  },
+  {
+    "state_name": "Karnataka",
+    "canonical_district_name": "Kolar",
+    "aliases": [
+      "ಕೋಲಾರ",
+      "kolar district",
+      "bangarapet",
+      "malur",
+      "mulbagal"
+    ],
+    "historical_bifurcations": "Chikkaballapura district bifurcated from Kolar in 2007.",
+    "agroclimatic_zone": "Eastern Dry Zone (Zone 5)"
+  },
+  {
+    "state_name": "Karnataka",
+    "canonical_district_name": "Vijayanagara",
+    "aliases": [
+      "ವಿಜಯನಗರ",
+      "vijayanagar",
+      "hospet",
+      "hosapete",
+      "harapanahalli"
+    ],
+    "historical_bifurcations": "Carved out of Ballari (Bellary) district as 31st district in October 2021.",
+    "agroclimatic_zone": "Northern Dry Zone (Zone 3)"
+  },
+  {
+    "state_name": "Karnataka",
+    "canonical_district_name": "Ramanagara",
+    "aliases": [
+      "ರಾಮನಗರ",
+      "ramanagar",
+      "channapatna",
+      "kanakapura",
+      "magadi"
+    ],
+    "historical_bifurcations": "Carved out of Bengaluru Rural district in August 2007.",
+    "agroclimatic_zone": "Eastern Dry Zone (Zone 5)"
+  },
+  {
+    "state_name": "Karnataka",
+    "canonical_district_name": "Shivamogga",
+    "aliases": [
+      "ಶಿವಮೊಗ್ಗ",
+      "shimoga",
+      "shimoga district",
+      "bhadravati",
+      "sagara"
+    ],
+    "historical_bifurcations": "Renamed officially from Shimoga to Shivamogga in 2014.",
+    "agroclimatic_zone": "Southern Transition Zone (Zone 7) & Hilly Zone (Zone 9)"
+  },
+  {
+    "state_name": "Karnataka",
+    "canonical_district_name": "Dharwad",
+    "aliases": [
+      "ಧಾರವಾಡ",
+      "dharwad district",
+      "hubli",
+      "hubballi",
+      "navalgund"
+    ],
+    "historical_bifurcations": "Haveri and Gadag districts carved out of erstwhile Dharwad in 1997.",
+    "agroclimatic_zone": "Northern Transition Zone (Zone 8)"
+  }
+]
